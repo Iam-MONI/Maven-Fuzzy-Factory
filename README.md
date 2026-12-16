@@ -119,4 +119,4 @@ Maven Fuzzy Factory has a solid sales base, with about $1.94M in revenue and an 
 
 The business can address these risks by improving the mobile experience, promoting its other products, testing smaller marketing channels, planning stock and ad spend around the peak season, and investigating why items are refunded. Together, these steps would make revenue higher, more stable and less dependent on one product or channel.
 
-![Maven Fuzzy Factory dashboard](<Week 2/dashboard.png>)
+![Maven Fuzzy Factory dashboard](Week%202/Screenshot%202026-12-16%20015646.png)
