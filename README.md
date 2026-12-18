@@ -5,12 +5,19 @@ This project analyses data from Maven Fuzzy Factory, an online retailer that sel
 ## Purpose
 
 The purpose of this analysis is to understand how Maven Fuzzy Factory is performing and to turn its raw data into insights that support better business decisions. Specifically, it aims to:
+
 •	Measure overall performance through total revenue, number of orders and average order value.
+
 •	Identify which products generate the most revenue and which perform poorly.
+
 •	Find out which marketing sources drive the most website traffic and which convert visitors into customers.
+
 •	Track the session-to-order conversion rate to see how well the website turns visits into sales.
+
 •	Assess the number and value of refunds and their impact on revenue.
+
 •	Spot monthly trends, including the highest and lowest revenue months, to guide planning and seasonal strategy.
+
 Together, these findings help the business decide where to focus its marketing spend, which products to promote, and how to improve sales and reduce losses.
 
 
